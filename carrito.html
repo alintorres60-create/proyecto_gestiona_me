@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>Carrito</h1>
+
+  <div id="carrito"></div>
+
+  <h3>Total: $<span id="total">0</span></h3>
+
+  <br>
+
+  <button onclick="generarTicket()">Generar Ticket</button>
+
+  <br><br>
+
+  <h3>Ticket de Compra</h3>
+
+  <div id="ticket"></div>
+
+  <br>
+
+  <button id="finalizar" onclick="finalizarCompra()" style="display:none;">
+    Finalizar compra
+  </button>
+
+  <p><a href="menu.html">Menu</a></p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
